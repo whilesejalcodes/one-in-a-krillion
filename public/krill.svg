@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#0b1728"/>
+
+  <!-- Antennae -->
+  <path d="M27 18V11H20V7H15V11H20V15H24V20Z" fill="#ff5b9a"/>
+  <path d="M37 18V11H44V7H49V11H44V15H40V20Z" fill="#ff5b9a"/>
+
+  <!-- Tail -->
+  <rect x="12" y="31" width="7" height="7" fill="#ff5b9a"/>
+  <rect x="7" y="27" width="6" height="7" fill="#ff5b9a"/>
+  <rect x="7" y="37" width="6" height="7" fill="#ff5b9a"/>
+
+  <!-- Body -->
+  <rect x="19" y="22" width="26" height="26" fill="#f45489"/>
+  <rect x="24" y="18" width="16" height="8" fill="#ff7eaa"/>
+  <rect x="24" y="44" width="16" height="7" fill="#d93e78"/>
+
+  <!-- Face -->
+  <rect x="35" y="27" width="7" height="7" fill="#0b1728"/>
+  <rect x="37" y="29" width="3" height="3" fill="#ffffff"/>
+
+  <!-- Legs -->
+  <rect x="24" y="48" width="5" height="6" fill="#ff5b9a"/>
+  <rect x="35" y="48" width="5" height="6" fill="#ff5b9a"/>
+
+  <!-- Highlight -->
+  <rect x="20" y="27" width="4" height="4" fill="#ff9fc0"/>
+</svg>
