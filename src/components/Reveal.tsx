@@ -36,14 +36,14 @@ export default function Reveal({
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
+          setVisible(true);
           setHasAppeared(true);
+          observer.disconnect();
         }
-
-        setVisible(entry.isIntersecting);
       },
       {
-        threshold: 0,
-        rootMargin: "120px 0px 120px 0px",
+        threshold: 0.1,
+        rootMargin: "0px 0px -25px 0px",
       },
     );
 

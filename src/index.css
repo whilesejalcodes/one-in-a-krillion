@@ -4733,22 +4733,22 @@ a:focus-visible {
 @keyframes underwater-reveal {
   0% {
     opacity: 0;
-    translate: 0 28px;
-    scale: 0.98;
+    transform: translateY(40px) scale(0.96);
+  }
+
+  65% {
+    opacity: 1;
+    transform: translateY(-6px) scale(1.01);
+  }
+
+  85% {
+    transform: translateY(2px) scale(0.998);
   }
 
   100% {
     opacity: 1;
-    translate: 0 0;
-    scale: 1;
+    transform: translateY(0) scale(1);
   }
-}
-
-.scroll-reveal:focus-within {
-  opacity: 1;
-  animation: none;
-  translate: none;
-  scale: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
